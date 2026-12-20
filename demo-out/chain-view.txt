@@ -1,0 +1,7 @@
+$ zcash-cli getrawtransaction 540efff02285bc47… 1   # a node outside the board
+  "vin": 0 transparent inputs,  "vout": 0 transparent outputs
+  "vShieldedSpend": 0,  "vShieldedOutput": 0   (no Sapling)
+  "orchard": 2 actions,  "valueBalance": 0.00010000   (only the network fee is public)
+  "nullifier": "40c45809cfb0e20e7b339b9c86a415f63f810a65…"
+  "encCiphertext": "67a420cad2c5effd0347072e8ae7e20d25854f62…"
+  Not visible on chain: the post text, the token, the postage, who sent it, that it went to the board.

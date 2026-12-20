@@ -1,0 +1,147 @@
+{"t": 0.13, "pane": "board", "text": "[board 13:04:25] board address uregtest1cpmxg6gl0a04hhf\u2026 (Orchard)"}
+{"t": 0.13, "pane": "board", "text": "[board 13:04:25] postage 0.0001 TAZ per post, 0.0002 TAZ per private message"}
+{"t": 0.14, "pane": "board", "text": "[board 13:04:25] public board on http://127.0.0.1:8090"}
+{"t": 3.01, "pane": "scene", "text": "1. One-time invites"}
+{"t": 3.07, "pane": "admin", "text": "$ zboard-admin invites 4"}
+{"t": 3.07, "pane": "admin", "text": "issued 4 one-time invite codes (only their hashes are stored):"}
+{"t": 3.07, "pane": "admin", "text": "  979ae32808628288d3e11ad9677947df"}
+{"t": 3.07, "pane": "admin", "text": "  5dee0d23e1be610567ad976b71f07b66"}
+{"t": 3.07, "pane": "admin", "text": "  c0a9443d3b27695d902da429455c17c4"}
+{"t": 3.07, "pane": "admin", "text": "  ce4773670d4422e85ccdf320642e15ae"}
+{"t": 3.07, "pane": "alice", "text": "$ zboard join --board uregtest1cpmxg6g\u2026 --invite 979ae328\u2026"}
+{"t": 3.16, "pane": "alice", "text": "[alice 13:04:28] secret chain created locally, 1000 links; anchor 5dee5cb114d6\u2026"}
+{"t": 3.16, "pane": "alice", "text": "[alice 13:04:28] my pseudonym will be sunny-tiger-19ef"}
+{"t": 7.71, "pane": "alice", "text": "[alice 13:04:32] JOIN sent in shielded tx 74803dcaca41\u2026 (with a private inbox)"}
+{"t": 7.74, "pane": "bob", "text": "$ zboard join --board uregtest1cpmxg6g\u2026 --invite 5dee0d23\u2026"}
+{"t": 7.83, "pane": "bob", "text": "[bob 13:04:32] secret chain created locally, 1000 links; anchor e80d64630a02\u2026"}
+{"t": 7.83, "pane": "bob", "text": "[bob 13:04:32] my pseudonym will be lucky-wolf-78b9"}
+{"t": 7.88, "pane": "chain", "text": "[miner 13:04:32] block 113"}
+{"t": 11.89, "pane": "bob", "text": "[bob 13:04:36] JOIN sent in shielded tx 69a72042b092\u2026 (with a private inbox)"}
+{"t": 11.91, "pane": "carol", "text": "$ zboard join --board uregtest1cpmxg6g\u2026 --invite c0a9443d\u2026 --no-inbox"}
+{"t": 12.01, "pane": "carol", "text": "[carol 13:04:36] secret chain created locally, 1000 links; anchor c752e5a69ca1\u2026"}
+{"t": 12.01, "pane": "carol", "text": "[carol 13:04:36] my pseudonym will be happy-tiger-1000"}
+{"t": 16.56, "pane": "carol", "text": "[carol 13:04:41] JOIN sent in shielded tx 96c135ba21ee\u2026 (without a private inbox)"}
+{"t": 16.86, "pane": "chain", "text": "[miner 13:04:41] block 114"}
+{"t": 23.41, "pane": "board", "text": "[board 13:04:48] block  114     join: new member lucky-wolf-78b9 (invite accepted, private inbox)"}
+{"t": 23.42, "pane": "board", "text": "[board 13:04:48] block  114     join: new member sunny-tiger-19ef (invite accepted, private inbox)"}
+{"t": 23.42, "pane": "board", "text": "[board 13:04:48] block  114     sent: welcome delivered in shielded tx 279682cb84dd\u2026"}
+{"t": 23.42, "pane": "board", "text": "[board 13:04:48] block  114     sent: welcome delivered in shielded tx 279682cb84dd\u2026"}
+{"t": 23.96, "pane": "chain", "text": "[miner 13:04:48] block 115"}
+{"t": 24.94, "pane": "board", "text": "[board 13:04:49] block  115     join: new member happy-tiger-1000 (invite accepted, no inbox)"}
+{"t": 25.42, "pane": "alice", "text": "$ zboard inbox --wait 90 --expect 1"}
+{"t": 28.49, "pane": "chain", "text": "[miner 13:04:53] block 116"}
+{"t": 29.54, "pane": "alice", "text": "[alice 13:04:54] inbox block 116: WELCOME, you are sunny-tiger-19ef"}
+{"t": 29.56, "pane": "mallory", "text": "$ zboard join --board uregtest1cpmxg6g\u2026 --invite 979ae328\u2026   # Alice's code, already used"}
+{"t": 29.65, "pane": "mallory", "text": "[mallory 13:04:54] secret chain created locally, 1000 links; anchor 1be4869d2931\u2026"}
+{"t": 29.65, "pane": "mallory", "text": "[mallory 13:04:54] my pseudonym will be brave-wolf-c9f6"}
+{"t": 31.68, "pane": "mallory", "text": "[mallory 13:04:56] JOIN sent in shielded tx 196e2afda9e1\u2026 (without a private inbox)"}
+{"t": 32.99, "pane": "chain", "text": "[miner 13:04:57] block 117"}
+{"t": 34.1, "pane": "board", "text": "[board 13:04:59] block  117 rejected: JOIN with invite 979ae3\u2026 that was already used"}
+{"t": 34.71, "pane": "scene", "text": "2. Posting under pseudonyms"}
+{"t": 34.71, "pane": "alice", "text": "$ zboard post --channel dorm Heating is off on floor 4 of Block B again. Anyone else? Should we write to the dorm office together?"}
+{"t": 36.87, "pane": "alice", "text": "[alice 13:05:01] POST #dorm sent, token 8169a7b6f9\u2026, postage 0.00010000 TAZ, tx 540efff02285\u2026"}
+{"t": 37.51, "pane": "chain", "text": "[miner 13:05:02] block 118"}
+{"t": 42.01, "pane": "chain", "text": "[miner 13:05:06] block 119"}
+{"t": 46.52, "pane": "chain", "text": "[miner 13:05:11] block 120"}
+{"t": 47.88, "pane": "board", "text": "[board 13:05:12] block  120     post: p1 #dorm by sunny-tiger-19ef: Heating is off on floor 4 of Block B again. Anyone else? Should we wri"}
+{"t": 47.92, "pane": "carol", "text": "$ zboard post --channel courses Is the Linear Algebra homework deadline Friday or Sunday? The syllabus and the course page disagree."}
+{"t": 50.05, "pane": "carol", "text": "[carol 13:05:14] POST #courses sent, token 62dc830b9d\u2026, postage 0.00010000 TAZ, tx 265164e5b005\u2026"}
+{"t": 51.03, "pane": "chain", "text": "[miner 13:05:15] block 121"}
+{"t": 55.53, "pane": "chain", "text": "[miner 13:05:20] block 122"}
+{"t": 57.09, "pane": "board", "text": "[board 13:05:22] block  122     post: p2 #courses by happy-tiger-1000: Is the Linear Algebra homework deadline Friday or Sunday? The syllabus"}
+{"t": 57.1, "pane": "bob", "text": "$ zboard reply --post p1 Floor 3 too, since Monday night. I'm in."}
+{"t": 59.26, "pane": "bob", "text": "[bob 13:05:24] REPLY to p1 sent, token a4b98ff79e\u2026, tx d3a26cd686e9\u2026"}
+{"t": 59.28, "pane": "alice", "text": "$ zboard reply --post p2 The course page was updated on Tuesday: Sunday 23:59, late until Monday with a penalty."}
+{"t": 61.39, "pane": "alice", "text": "[alice 13:05:26] REPLY to p2 sent, token 2a63660276\u2026, tx c98097920610\u2026"}
+{"t": 61.63, "pane": "chain", "text": "[miner 13:05:26] block 123"}
+{"t": 63.28, "pane": "board", "text": "[board 13:05:28] block  123    reply: p3 reply to p1 by lucky-wolf-78b9: Floor 3 too, since Monday night. I'm in."}
+{"t": 66.13, "pane": "chain", "text": "[miner 13:05:31] block 124"}
+{"t": 67.92, "pane": "board", "text": "[board 13:05:32] block  124    reply: p4 reply to p2 by sunny-tiger-19ef: The course page was updated on Tuesday: Sunday 23:59, late u"}
+{"t": 69.37, "pane": "screen", "text": "board-1.png"}
+{"t": 69.37, "pane": "scene", "text": "3. Private messages without revealing addresses"}
+{"t": 69.37, "pane": "bob", "text": "$ zboard dm --to p1 I can draft the letter to the dorm office tonight. Want to co-sign?"}
+{"t": 71.48, "pane": "bob", "text": "[bob 13:05:36] private message to p1 sent, token 2796b63c88\u2026, tx 027d70399c85\u2026"}
+{"t": 71.5, "pane": "alice", "text": "$ zboard inbox --wait 120 --expect 2"}
+{"t": 71.58, "pane": "chain", "text": "[miner 13:05:36] block 125"}
+{"t": 76.08, "pane": "chain", "text": "[miner 13:05:40] block 126"}
+{"t": 79.24, "pane": "board", "text": "[board 13:05:44] block  126       dm: lucky-wolf-78b9 sent a private message; forwarded to the recipient's inbox (recipient and text not published)"}
+{"t": 79.24, "pane": "board", "text": "[board 13:05:44] block  126     sent: dm delivered in shielded tx 67bd609fc282\u2026"}
+{"t": 80.59, "pane": "chain", "text": "[miner 13:05:45] block 127"}
+{"t": 81.62, "pane": "alice", "text": "[alice 13:05:46] inbox block 127: private message from lucky-wolf-78b9 about p1: \"I can draft the letter to the dorm office tonight. Want to co-sign?\""}
+{"t": 81.65, "pane": "alice", "text": "$ zboard dm --to lucky-wolf-78b9 Yes! Send me the draft and I'll add the floor 4 details."}
+{"t": 83.8, "pane": "alice", "text": "[alice 13:05:48] private message to lucky-wolf-78b9 sent, token 7f6af7940d\u2026, tx 3af5f1750e58\u2026"}
+{"t": 83.82, "pane": "bob", "text": "$ zboard inbox --wait 120 --expect 2"}
+{"t": 85.1, "pane": "chain", "text": "[miner 13:05:50] block 128"}
+{"t": 89.61, "pane": "chain", "text": "[miner 13:05:54] block 129"}
+{"t": 93.71, "pane": "board", "text": "[board 13:05:58] block  129       dm: sunny-tiger-19ef sent a private message; forwarded to the recipient's inbox (recipient and text not published)"}
+{"t": 93.71, "pane": "board", "text": "[board 13:05:58] block  129     sent: dm delivered in shielded tx 86de434e64d8\u2026"}
+{"t": 94.11, "pane": "chain", "text": "[miner 13:05:59] block 130"}
+{"t": 98.61, "pane": "chain", "text": "[miner 13:06:03] block 131"}
+{"t": 99.96, "pane": "bob", "text": "[bob 13:06:04] inbox block 116: WELCOME, you are lucky-wolf-78b9"}
+{"t": 99.96, "pane": "bob", "text": "[bob 13:06:04] inbox block 131: private message from sunny-tiger-19ef about lucky-wolf-78b9: \"Yes! Send me the draft and I'll add the floor 4 details.\""}
+{"t": 99.98, "pane": "scene", "text": "4. Anonymous tips"}
+{"t": 99.98, "pane": "carol", "text": "$ zboard tip --to p4 --amount 0.01 Thanks, that saved my weekend"}
+{"t": 102.13, "pane": "carol", "text": "[carol 13:06:07] anonymous tip of 0.01000000 TAZ for p4 sent, no token attached, tx e4854c62ed23\u2026"}
+{"t": 102.15, "pane": "alice", "text": "$ zboard inbox --wait 120 --expect 3"}
+{"t": 103.12, "pane": "chain", "text": "[miner 13:06:08] block 132"}
+{"t": 106.68, "pane": "board", "text": "[board 13:06:11] block  132      tip: anonymous tip for p4 forwarded privately (sender unknown, amount not published)"}
+{"t": 106.68, "pane": "board", "text": "[board 13:06:11] block  132     sent: tip delivered in shielded tx f17d1833b1a8\u2026"}
+{"t": 107.64, "pane": "chain", "text": "[miner 13:06:12] block 133"}
+{"t": 112.14, "pane": "chain", "text": "[miner 13:06:17] block 134"}
+{"t": 114.29, "pane": "alice", "text": "[alice 13:06:19] inbox block 134: anonymous tip of 0.00990000 TAZ for p4: \"Thanks, that saved my weekend\""}
+{"t": 114.31, "pane": "scene", "text": "5. Attacks"}
+{"t": 114.31, "pane": "carol", "text": "$ zboard post --channel dorm \"This is Alice. Ignore my last post.\" --token 8169a7b6f9\u2026   # copied from p1"}
+{"t": 116.44, "pane": "carol", "text": "[carol 13:06:21] POST #dorm sent, token 8169a7b6f9\u2026, postage 0.00010000 TAZ, tx 553c68b35260\u2026"}
+{"t": 116.46, "pane": "carol", "text": "$ zboard post --channel dorm \"Alice here, new account.\" --token <random 32 bytes>"}
+{"t": 116.66, "pane": "chain", "text": "[miner 13:06:21] block 135"}
+{"t": 121.17, "pane": "chain", "text": "[miner 13:06:26] block 136"}
+{"t": 122.3, "pane": "board", "text": "[board 13:06:27] block  136 rejected: replayed token 8169a7b6f9\u2026 (already used by sunny-tiger-19ef)"}
+{"t": 135.69, "pane": "chain", "text": "[miner 13:06:40] block 137"}
+{"t": 144.24, "pane": "chain", "text": "[miner 13:06:49] block 138"}
+{"t": 148.74, "pane": "chain", "text": "[miner 13:06:53] block 139"}
+{"t": 153.32, "pane": "carol", "text": "[carol 13:06:58] POST #dorm sent, token a69ca51590\u2026, postage 0.00010000 TAZ, tx dd9b2314e817\u2026"}
+{"t": 153.6, "pane": "chain", "text": "[miner 13:06:58] block 140"}
+{"t": 158.11, "pane": "chain", "text": "[miner 13:07:03] block 141"}
+{"t": 159.98, "pane": "board", "text": "[board 13:07:04] block  141 rejected: token a69ca51590\u2026 does not extend any member's chain (forged)"}
+{"t": 160.42, "pane": "bob", "text": "$ zboard post --channel general Free post? --postage 0"}
+{"t": 162.55, "pane": "bob", "text": "[bob 13:07:07] POST #general sent, token 6ddbed45d1\u2026, postage 0.00000000 TAZ, tx 20b0fbb60d09\u2026"}
+{"t": 162.77, "pane": "chain", "text": "[miner 13:07:07] block 142"}
+{"t": 167.28, "pane": "chain", "text": "[miner 13:07:12] block 143"}
+{"t": 171.49, "pane": "board", "text": "[board 13:07:16] block  143 rejected: lucky-wolf-78b9: postage 0.00000000 below 0.00010000 TAZ"}
+{"t": 171.49, "pane": "board", "text": "[board 13:07:16] block  143     sent: notice delivered in shielded tx 006a69c308e0\u2026"}
+{"t": 171.49, "pane": "bob", "text": "$ zboard inbox --wait 90 --expect 3"}
+{"t": 171.78, "pane": "chain", "text": "[miner 13:07:16] block 144"}
+{"t": 176.31, "pane": "chain", "text": "[miner 13:07:21] block 145"}
+{"t": 177.61, "pane": "bob", "text": "[bob 13:07:22] inbox block 145: notice about postage: needs 0.00010000 TAZ postage"}
+{"t": 177.64, "pane": "scene", "text": "6. Anyone can audit the board"}
+{"t": 177.64, "pane": "auditor", "text": "$ python3 -m board.audit http://127.0.0.1:8090/api/board"}
+{"t": 177.71, "pane": "auditor", "text": "audit: 3 pseudonyms, 7 chain links, 4 posts and replies checked"}
+{"t": 177.71, "pane": "auditor", "text": "audit: OK, every post is signed by its author's hash chain"}
+{"t": 177.73, "pane": "alice", "text": "$ zboard audit"}
+{"t": 177.82, "pane": "alice", "text": "[alice 13:07:22] audit: OK, all 3 actions under sunny-tiger-19ef are mine, texts unchanged"}
+{"t": 177.84, "pane": "auditor", "text": "$ python3 -m board.audit tampered-board.json   # copy edited by a dishonest operator"}
+{"t": 177.91, "pane": "auditor", "text": "audit: 3 pseudonyms, 7 chain links, 5 posts and replies checked"}
+{"t": 177.91, "pane": "auditor", "text": "audit: FAIL p2: text does not match its published hash"}
+{"t": 177.91, "pane": "auditor", "text": "audit: FAIL p9 by sunny-tiger-19ef: no valid chain link backs this post (forged?)"}
+{"t": 177.92, "pane": "scene", "text": "7. Moderation stays transparent"}
+{"t": 177.92, "pane": "carol", "text": "$ zboard post --channel courses Selling my old graphing calculator, cheap, DM me"}
+{"t": 180.04, "pane": "carol", "text": "[carol 13:07:24] POST #courses sent, token 0299624949\u2026, postage 0.00010000 TAZ, tx ad0358dc62dc\u2026"}
+{"t": 180.82, "pane": "chain", "text": "[miner 13:07:25] block 146"}
+{"t": 182.54, "pane": "board", "text": "[board 13:07:27] block  146     post: p5 #courses by happy-tiger-1000: Selling my old graphing calculator, cheap, DM me"}
+{"t": 183.08, "pane": "admin", "text": "$ zboard-admin hide p5 off-topic, please use #market"}
+{"t": 183.13, "pane": "admin", "text": "p5 will be hidden: off-topic, please use #market"}
+{"t": 184.13, "pane": "board", "text": "[board 13:07:29] block  146 moderate: p5 hidden by moderator: off-topic, please use #market"}
+{"t": 184.14, "pane": "auditor", "text": "$ python3 -m board.audit http://127.0.0.1:8090/api/board"}
+{"t": 184.22, "pane": "auditor", "text": "audit: 3 pseudonyms, 8 chain links, 5 posts and replies checked"}
+{"t": 184.22, "pane": "auditor", "text": "audit: OK, every post is signed by its author's hash chain"}
+{"t": 185.03, "pane": "screen", "text": "board-2.png"}
+{"t": 185.03, "pane": "scene", "text": "8. What the blockchain shows"}
+{"t": 185.13, "pane": "chain-view", "text": "$ zcash-cli getrawtransaction 540efff02285bc47\u2026 1   # a node outside the board"}
+{"t": 185.13, "pane": "chain-view", "text": "  \"vin\": 0 transparent inputs,  \"vout\": 0 transparent outputs"}
+{"t": 185.13, "pane": "chain-view", "text": "  \"vShieldedSpend\": 0,  \"vShieldedOutput\": 0   (no Sapling)"}
+{"t": 185.13, "pane": "chain-view", "text": "  \"orchard\": 2 actions,  \"valueBalance\": 0.00010000   (only the network fee is public)"}
+{"t": 185.13, "pane": "chain-view", "text": "  \"nullifier\": \"40c45809cfb0e20e7b339b9c86a415f63f810a65\u2026\""}
+{"t": 185.13, "pane": "chain-view", "text": "  \"encCiphertext\": \"67a420cad2c5effd0347072e8ae7e20d25854f62\u2026\""}
+{"t": 185.13, "pane": "chain-view", "text": "  Not visible on chain: the post text, the token, the postage, who sent it, that it went to the board."}
+{"t": 185.14, "pane": "scene", "text": "end"}
+{"t": 185.31, "pane": "chain", "text": "[miner 13:07:30] block 147"}

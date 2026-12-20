@@ -1,0 +1,278 @@
+{
+ "height": 147,
+ "posts": [
+  {
+   "id": "p1",
+   "kind": "post",
+   "channel": "dorm",
+   "parent": null,
+   "nym": "sunny-tiger-19ef",
+   "text": "Heating is off on floor 4 of Block B again. Anyone else? Should we write to the dorm office together?",
+   "text_sha256": "492a6fc1a1ed7132698871d42cd6148d1531c6cf928032fca25baceb2f8f2aa1",
+   "height": 120,
+   "txid": "540efff02285bc47df8fc8e2f236be26b62b99e4926597ba505325abb16e8748",
+   "token": "8169a7b6f94839fe3e31da29563c1ee81273b9fb3a270560078e04a3f1e91212",
+   "tips": 0
+  },
+  {
+   "id": "p2",
+   "kind": "post",
+   "channel": "courses",
+   "parent": null,
+   "nym": "happy-tiger-1000",
+   "text": "Is the Linear Algebra homework deadline Friday or Sunday? The syllabus and the course page disagree.",
+   "text_sha256": "369d9b2ec643df5bb0487ed789ccffd2a6c35b96f8ae4e42b0998fbf69a1d168",
+   "height": 122,
+   "txid": "265164e5b005d2d7e3ccc3d1dc423c44d416098340512ee287dcf59c7352c019",
+   "token": "62dc830b9d47ba816e54c272094044b8a0c88003c6f79f9f0e6b2304cecd6413",
+   "tips": 0
+  },
+  {
+   "id": "p3",
+   "kind": "reply",
+   "channel": "dorm",
+   "parent": "p1",
+   "nym": "lucky-wolf-78b9",
+   "text": "Floor 3 too, since Monday night. I'm in.",
+   "text_sha256": "2d2b05dcc9e4e4d7979eb37def16c874b75528ca49e254590746461ff3a3556e",
+   "height": 123,
+   "txid": "d3a26cd686e9959a02861490638d91affa12afc7efee59c46ed8863583dcd756",
+   "token": "a4b98ff79eba3af46d6033652eb1ed55ae1044cde7897040c0be10dc5d24a00f",
+   "tips": 0
+  },
+  {
+   "id": "p4",
+   "kind": "reply",
+   "channel": "courses",
+   "parent": "p2",
+   "nym": "sunny-tiger-19ef",
+   "text": "The course page was updated on Tuesday: Sunday 23:59, late until Monday with a penalty.",
+   "text_sha256": "94db0dffef997f249e41856e13629c5823c7ce072e38b379292749897d7df8c8",
+   "height": 124,
+   "txid": "c98097920610e62eac99ae4eb225f78d4e7d742076a11f2f73af304b33f67683",
+   "token": "2a63660276c087eb4b185af71ded3c0da822b57f561f1bf1200dcc8dcd10ed7a",
+   "tips": 1
+  },
+  {
+   "id": "p5",
+   "kind": "post",
+   "channel": "courses",
+   "parent": null,
+   "nym": "happy-tiger-1000",
+   "text": null,
+   "text_sha256": "af6e713ea562e01f69a91ef0f05d8f426a5166f70968fdbfdff81059688acadc",
+   "height": 146,
+   "txid": "ad0358dc62dc3165e576fa2fa194cb7b317f55de012d266e157ebd6b1d7a6dc3",
+   "token": "0299624949a58c7af4b6a5a81b94e1b76fba26554f786d7ab4bc8787407edf50",
+   "tips": 0,
+   "hidden": "off-topic, please use #market"
+  }
+ ],
+ "members": [
+  {
+   "nym": "lucky-wolf-78b9",
+   "anchor": "e80d64630a0284cec05b79906922564ba0175f19d8b58af8ff296904d1f41127",
+   "joined": 114,
+   "tokens_left": 997,
+   "has_inbox": true,
+   "log": [
+    {
+     "height": 123,
+     "token": "a4b98ff79eba3af46d6033652eb1ed55ae1044cde7897040c0be10dc5d24a00f",
+     "steps": 1,
+     "kind": "reply",
+     "ref": "p3"
+    },
+    {
+     "height": 126,
+     "token": "2796b63c88bbe4a79f187f1bfe183ef664e6b22310023799c3225d3628bcf851",
+     "steps": 1,
+     "kind": "dm",
+     "ref": null
+    },
+    {
+     "height": 143,
+     "token": "6ddbed45d1453d2f560cff1ff3844501c951bd53a8f4734e677743e4831ded91",
+     "steps": 1,
+     "kind": "rejected",
+     "ref": "postage"
+    }
+   ]
+  },
+  {
+   "nym": "sunny-tiger-19ef",
+   "anchor": "5dee5cb114d664a8c9bf0fad51257a37e05346073b7b103a14d631eb6b74741c",
+   "joined": 114,
+   "tokens_left": 997,
+   "has_inbox": true,
+   "log": [
+    {
+     "height": 120,
+     "token": "8169a7b6f94839fe3e31da29563c1ee81273b9fb3a270560078e04a3f1e91212",
+     "steps": 1,
+     "kind": "post",
+     "ref": "p1"
+    },
+    {
+     "height": 124,
+     "token": "2a63660276c087eb4b185af71ded3c0da822b57f561f1bf1200dcc8dcd10ed7a",
+     "steps": 1,
+     "kind": "reply",
+     "ref": "p4"
+    },
+    {
+     "height": 129,
+     "token": "7f6af7940d57c68c21ba93d7b9cf11c6ff5be5f80d8b92e428c30526b1ee40e0",
+     "steps": 1,
+     "kind": "dm",
+     "ref": null
+    }
+   ]
+  },
+  {
+   "nym": "happy-tiger-1000",
+   "anchor": "c752e5a69ca13067c8589009e2ce9762f6d6b5c03a1ac471cb29331fabf2b1bb",
+   "joined": 115,
+   "tokens_left": 998,
+   "has_inbox": false,
+   "log": [
+    {
+     "height": 122,
+     "token": "62dc830b9d47ba816e54c272094044b8a0c88003c6f79f9f0e6b2304cecd6413",
+     "steps": 1,
+     "kind": "post",
+     "ref": "p2"
+    },
+    {
+     "height": 146,
+     "token": "0299624949a58c7af4b6a5a81b94e1b76fba26554f786d7ab4bc8787407edf50",
+     "steps": 1,
+     "kind": "post",
+     "ref": "p5"
+    }
+   ]
+  }
+ ],
+ "invites": {
+  "issued": 4,
+  "used": 3
+ },
+ "postage_total": "0.00090000",
+ "events": [
+  {
+   "height": 114,
+   "kind": "join",
+   "text": "new member lucky-wolf-78b9 (invite accepted, private inbox)"
+  },
+  {
+   "height": 114,
+   "kind": "join",
+   "text": "new member sunny-tiger-19ef (invite accepted, private inbox)"
+  },
+  {
+   "height": 114,
+   "kind": "sent",
+   "text": "welcome delivered in shielded tx 279682cb84dd\u2026"
+  },
+  {
+   "height": 114,
+   "kind": "sent",
+   "text": "welcome delivered in shielded tx 279682cb84dd\u2026"
+  },
+  {
+   "height": 115,
+   "kind": "join",
+   "text": "new member happy-tiger-1000 (invite accepted, no inbox)"
+  },
+  {
+   "height": 117,
+   "kind": "rejected",
+   "text": "JOIN with invite 979ae3\u2026 that was already used"
+  },
+  {
+   "height": 120,
+   "kind": "post",
+   "text": "p1 #dorm by sunny-tiger-19ef: Heating is off on floor 4 of Block B again. Anyone else? Should we wri"
+  },
+  {
+   "height": 122,
+   "kind": "post",
+   "text": "p2 #courses by happy-tiger-1000: Is the Linear Algebra homework deadline Friday or Sunday? The syllabus"
+  },
+  {
+   "height": 123,
+   "kind": "reply",
+   "text": "p3 reply to p1 by lucky-wolf-78b9: Floor 3 too, since Monday night. I'm in."
+  },
+  {
+   "height": 124,
+   "kind": "reply",
+   "text": "p4 reply to p2 by sunny-tiger-19ef: The course page was updated on Tuesday: Sunday 23:59, late u"
+  },
+  {
+   "height": 126,
+   "kind": "dm",
+   "text": "lucky-wolf-78b9 sent a private message; forwarded to the recipient's inbox (recipient and text not published)"
+  },
+  {
+   "height": 126,
+   "kind": "sent",
+   "text": "dm delivered in shielded tx 67bd609fc282\u2026"
+  },
+  {
+   "height": 129,
+   "kind": "dm",
+   "text": "sunny-tiger-19ef sent a private message; forwarded to the recipient's inbox (recipient and text not published)"
+  },
+  {
+   "height": 129,
+   "kind": "sent",
+   "text": "dm delivered in shielded tx 86de434e64d8\u2026"
+  },
+  {
+   "height": 132,
+   "kind": "tip",
+   "text": "anonymous tip for p4 forwarded privately (sender unknown, amount not published)"
+  },
+  {
+   "height": 132,
+   "kind": "sent",
+   "text": "tip delivered in shielded tx f17d1833b1a8\u2026"
+  },
+  {
+   "height": 136,
+   "kind": "rejected",
+   "text": "replayed token 8169a7b6f9\u2026 (already used by sunny-tiger-19ef)"
+  },
+  {
+   "height": 141,
+   "kind": "rejected",
+   "text": "token a69ca51590\u2026 does not extend any member's chain (forged)"
+  },
+  {
+   "height": 143,
+   "kind": "rejected",
+   "text": "lucky-wolf-78b9: postage 0.00000000 below 0.00010000 TAZ"
+  },
+  {
+   "height": 143,
+   "kind": "sent",
+   "text": "notice delivered in shielded tx 006a69c308e0\u2026"
+  },
+  {
+   "height": 146,
+   "kind": "post",
+   "text": "p5 #courses by happy-tiger-1000: Selling my old graphing calculator, cheap, DM me"
+  },
+  {
+   "height": 146,
+   "kind": "moderate",
+   "text": "p5 hidden by moderator: off-topic, please use #market"
+  }
+ ],
+ "board_address": "uregtest1cpmxg6gl0a04hhf5rf30hvasvr5fgjj3kj2f78p7e3jqyweet7xm2vd94zqz2kqd7ps3hzvrv226gqup3prmxv8crpmu5ys40sdx2dm3",
+ "balance": "0.01110000",
+ "postage": "0.00010000",
+ "dm_postage": "0.00020000",
+ "tip_min": "0.00100000"
+}

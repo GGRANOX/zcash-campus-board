@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+board-state.json
+board-state.tmp
+board-admin/
+demo-out/members/
+demo-out/admin/
+demo-out/board-state.json

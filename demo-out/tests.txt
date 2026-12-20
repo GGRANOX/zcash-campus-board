@@ -1,0 +1,40 @@
+test_invite_codes_are_not_stored (tests.test_board.AccessTests.test_invite_codes_are_not_stored) ... ok
+test_invite_is_one_time (tests.test_board.AccessTests.test_invite_is_one_time) ... ok
+test_members_joined_with_welcome (tests.test_board.AccessTests.test_members_joined_with_welcome) ... ok
+test_unknown_invite_rejected (tests.test_board.AccessTests.test_unknown_invite_rejected) ... ok
+test_hidden_post_keeps_chain_record (tests.test_board.AuditTests.test_hidden_post_keeps_chain_record) ... ok
+test_honest_board_passes (tests.test_board.AuditTests.test_honest_board_passes) ... ok
+test_operator_cannot_edit_text_silently (tests.test_board.AuditTests.test_operator_cannot_edit_text_silently) ... ok
+test_operator_cannot_invent_a_post (tests.test_board.AuditTests.test_operator_cannot_invent_a_post) ... ok
+test_public_view_has_no_secrets (tests.test_board.AuditTests.test_public_view_has_no_secrets) ... ok
+test_state_survives_restart (tests.test_board.AuditTests.test_state_survives_restart) ... ok
+test_dm_by_pseudonym (tests.test_board.CommunicationTests.test_dm_by_pseudonym) ... ok
+test_dm_forwarded_to_private_inbox_only (tests.test_board.CommunicationTests.test_dm_forwarded_to_private_inbox_only) ... ok
+test_dm_text_erased_after_delivery (tests.test_board.CommunicationTests.test_dm_text_erased_after_delivery) ... ok
+test_dm_to_member_without_inbox_rejected (tests.test_board.CommunicationTests.test_dm_to_member_without_inbox_rejected) ... ok
+test_postage_required (tests.test_board.CommunicationTests.test_postage_required) ... ok
+test_rate_limit (tests.test_board.CommunicationTests.test_rate_limit) ... ok
+test_reply_threads_under_root (tests.test_board.CommunicationTests.test_reply_threads_under_root) ... ok
+test_forged_token_rejected (tests.test_board.IdentityTests.test_forged_token_rejected) ... ok
+test_older_link_cannot_be_used_after_newer (tests.test_board.IdentityTests.test_older_link_cannot_be_used_after_newer) ... ok
+test_post_accepted_and_chain_advances (tests.test_board.IdentityTests.test_post_accepted_and_chain_advances) ... ok
+test_replayed_public_token_rejected (tests.test_board.IdentityTests.test_replayed_public_token_rejected) ... ok
+test_rotate_keeps_pseudonym (tests.test_board.IdentityTests.test_rotate_keeps_pseudonym) ... ok
+test_same_block_out_of_order_is_reordered (tests.test_board.IdentityTests.test_same_block_out_of_order_is_reordered) ... ok
+test_skipped_links_are_tolerated (tests.test_board.IdentityTests.test_skipped_links_are_tolerated) ... ok
+test_bad_memos_rejected (tests.test_board.ProtocolTests.test_bad_memos_rejected) ... ok
+test_chain_links_hash_down_to_anchor (tests.test_board.ProtocolTests.test_chain_links_hash_down_to_anchor) ... ok
+test_memo_limit (tests.test_board.ProtocolTests.test_memo_limit) ... ok
+test_nym_is_deterministic_and_readable (tests.test_board.ProtocolTests.test_nym_is_deterministic_and_readable) ... ok
+test_post_ids_and_nyms_are_not_confused (tests.test_board.ProtocolTests.test_post_ids_and_nyms_are_not_confused) ... ok
+test_roundtrip_messages (tests.test_board.ProtocolTests.test_roundtrip_messages) ... ok
+test_tip_below_minimum_not_forwarded (tests.test_board.TipTests.test_tip_below_minimum_not_forwarded) ... ok
+test_tip_carries_no_identity (tests.test_board.TipTests.test_tip_carries_no_identity) ... ok
+test_tip_count_public_amount_and_note_not (tests.test_board.TipTests.test_tip_count_public_amount_and_note_not) ... ok
+test_tip_forwarded_with_value_to_author_inbox (tests.test_board.TipTests.test_tip_forwarded_with_value_to_author_inbox) ... ok
+test_tip_to_author_without_inbox_held (tests.test_board.TipTests.test_tip_to_author_without_inbox_held) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.074s
+
+OK

@@ -1,0 +1,124 @@
+1
+00:00:00,000 --> 00:00:07,000
+This is Zcash Campus Board: an invite-only anonymous board for students, where every post, private message and tip travels inside a shielded Zcash transaction.
+
+2
+00:00:07,000 --> 00:00:19,000
+Students join with a one-time invite and the anchor of a secret hash chain. Each post reveals the next link, which only its owner can compute. Private messages and tips go through the board to a private inbox, and anyone can audit the board.
+
+3
+00:00:19,000 --> 00:00:24,917
+Only students with a one-time invite can join. The board stores just the hash of each code.
+
+4
+00:00:24,917 --> 00:00:31,500
+Each client makes a secret hash chain; the pseudonym comes from its last link. Joining is one shielded transaction.
+
+5
+00:00:31,500 --> 00:00:36,250
+The board accepts the invites and welcomes members in their own wallets.
+
+6
+00:00:36,250 --> 00:00:39,750
+Mallory reuses Alice's invite code: rejected, each invite works once.
+
+7
+00:00:39,750 --> 00:00:43,583
+Posts and replies appear under pseudonyms, never under names or addresses.
+
+8
+00:00:43,583 --> 00:00:49,167
+A post carries the next link of the author's chain and 0.0001 TAZ postage against spam.
+
+9
+00:00:49,167 --> 00:00:54,417
+The board checks that the link hashes to the previous one, then publishes the post.
+
+10
+00:00:54,417 --> 00:00:58,917
+Bob and Alice reply in threads. Every reply is its own shielded transaction.
+
+11
+00:00:58,917 --> 00:01:04,917
+The public page after scene 2. Each post shows its pseudonym and a check mark: the page re-verifies every chain link in your browser.
+
+12
+00:01:04,917 --> 00:01:10,167
+Bob wants to talk to the author of p1 privately, without knowing who that is.
+
+13
+00:01:10,167 --> 00:01:15,417
+The board forwards it to the author's private inbox. Recipient and text are never published.
+
+14
+00:01:15,417 --> 00:01:22,000
+Alice reads it in her own wallet and answers Bob's pseudonym the same way. Neither learns the other's address.
+
+15
+00:01:22,000 --> 00:01:31,000
+Anonymous tips: Carol thanks Alice for her answer with 0.01 TAZ. The tip carries no chain link, so not even the board knows who sent it.
+
+16
+00:01:31,000 --> 00:01:36,250
+The board forwards the value to the author's private inbox and keeps only one fee.
+
+17
+00:01:36,250 --> 00:01:40,750
+Alice receives 0.0099 TAZ and the note. Neither side learns the other's address.
+
+18
+00:01:40,750 --> 00:01:45,583
+Attacks. Carol copies Alice's public token from p1 and tries to post as Alice.
+
+19
+00:01:45,583 --> 00:01:49,750
+Rejected: each link works once, and older links can't follow newer ones.
+
+20
+00:01:49,750 --> 00:01:54,250
+She invents a token: rejected, making the next link would mean inverting SHA-256.
+
+21
+00:01:54,250 --> 00:01:59,083
+Bob posts without postage: rejected, and he gets a private notice in his wallet.
+
+22
+00:01:59,083 --> 00:02:03,917
+Anyone can audit the board: every post must be backed by its author's chain.
+
+23
+00:02:03,917 --> 00:02:07,750
+Alice's client also checks the board shows exactly what she sent.
+
+24
+00:02:07,750 --> 00:02:12,250
+Now a dishonest operator invents a post as Alice and edits Carol's question.
+
+25
+00:02:12,250 --> 00:02:17,500
+The same audit catches both. Not even the operator can put words in your mouth.
+
+26
+00:02:17,500 --> 00:02:21,833
+A moderator hides an off-topic post.
+
+27
+00:02:21,833 --> 00:02:23,333
+The text disappears, but its chain record stays public, so the audit still passes.
+
+28
+00:02:23,333 --> 00:02:29,333
+The page at the end: the tip counter on Alice's answer, the hidden post, and the audit passing in the browser.
+
+29
+00:02:34,167 --> 00:02:44,167
+Here is Alice's first post as any other node sees it: no transparent inputs or outputs, two Orchard actions, and only the fee is public. The text, the token, the postage and both sides are encrypted.
+
+30
+00:02:44,167 --> 00:02:50,167
+35 unit tests cover invites, the hash-chain pseudonyms, private messages, tips, postage, rate limits, moderation and the audit.
+
+31
+00:02:50,167 --> 00:02:56,167
+Zcash Campus Board: speak freely on campus. Nobody can forge you, and nobody learns your address. The code is on GitHub.
+
